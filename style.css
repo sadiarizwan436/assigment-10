@@ -1,0 +1,37 @@
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background: #f5f5f5;
+font-family: Arial;
+}
+
+
+.board {
+width: 480px;
+height: 480px;
+display: grid;
+grid-template-columns: repeat(8, 1fr);
+grid-template-rows: repeat(8, 1fr);
+border: 5px solid #000;
+}
+
+
+.white {
+background: #f0d9b5;
+}
+
+
+.black {
+background: #b58863;
+}
+
+
+.square {
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 28px;
+font-weight: bold;
+}
